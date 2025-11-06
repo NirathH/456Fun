@@ -1,0 +1,756 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/USER_Admin/Desktop
+Eadd_sub_processor
+Z0 w1761895207
+Z1 DPx4 work 8 my_types 0 22 YYA6aXkZc<G>=3^nzTWiD2
+Z2 DPx4 work 13 my_components 0 22 fWbmV?[0DAF<zMLS?]JE12
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z5 dC:/Users/USER_Admin/Desktop/nirath_midterm
+Z6 8C:/Users/USER_Admin/Desktop/nirath_midterm/add_sub_processor.vhd
+Z7 FC:/Users/USER_Admin/Desktop/nirath_midterm/add_sub_processor.vhd
+l0
+L8
+VLaFL?Do9Qc1>kP8[mc0cP2
+!s100 Cfk5f8]jhG`ZARA^XX^U[0
+Z8 OV;C;10.5b;63
+32
+Z9 !s110 1761921257
+!i10b 1
+Z10 !s108 1761921257.000000
+Z11 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Desktop/nirath_midterm/add_sub_processor.vhd|
+Z12 !s107 C:/Users/USER_Admin/Desktop/nirath_midterm/add_sub_processor.vhd|
+!i113 1
+Z13 o-work work -2002 -explicit
+Z14 tExplicit 1 CvgOpt 0
+Abehavioral
+R1
+R2
+R3
+R4
+Z15 DEx4 work 17 add_sub_processor 0 22 LaFL?Do9Qc1>kP8[mc0cP2
+l66
+L20
+Z16 V[iA=Gj?ne_moje7:LfFAi1
+Z17 !s100 ZilNNVOcB<LSeIhiNUA_Q0
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 1
+R13
+R14
+Econtrol_unit
+Z18 w1761885856
+R3
+R4
+R5
+Z19 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/control_unit.vhd
+Z20 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/control_unit.vhd
+l0
+L4
+VK9P^VPS2Ac71lf^_d?_lY2
+!s100 5<P;4NACG0D^zm9:O:2;O3
+R8
+32
+Z21 !s110 1761889525
+!i10b 1
+Z22 !s108 1761889525.000000
+Z23 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/control_unit.vhd|
+Z24 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/control_unit.vhd|
+!i113 1
+R13
+R14
+Acontrol_unit_arch
+R3
+R4
+DEx4 work 12 control_unit 0 22 K9P^VPS2Ac71lf^_d?_lY2
+l18
+L16
+V3o]=P=42@TIFZe_Um;RSH1
+!s100 bVeDZzSEYm<YDDPPF[B?d2
+R8
+32
+R21
+!i10b 1
+R22
+R23
+R24
+!i113 1
+R13
+R14
+Ed_flipflop
+R18
+R3
+R4
+R5
+Z25 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_FlipFlop.vhd
+Z26 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_FlipFlop.vhd
+l0
+L5
+V`=>iTEm>PZWJhC5l6j;T31
+!s100 :NnDjnL_X5m57W5MSzS?K2
+R8
+32
+R9
+!i10b 1
+Z27 !s108 1761921256.000000
+Z28 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_FlipFlop.vhd|
+Z29 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_FlipFlop.vhd|
+!i113 1
+R13
+R14
+Ad_flipflop_arch
+R3
+R4
+DEx4 work 10 d_flipflop 0 22 `=>iTEm>PZWJhC5l6j;T31
+l23
+L12
+V98jf8Zi07JU6;B8lmc]nQ2
+!s100 4nhMWDhEgjk9JH8eQ]XN=2
+R8
+32
+R9
+!i10b 1
+R27
+R28
+R29
+!i113 1
+R13
+R14
+Ed_latch
+R18
+R3
+R4
+R5
+Z30 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_Latch.vhd
+Z31 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_Latch.vhd
+l0
+L5
+VDPgReBPoN5mMe1NZM0flE1
+!s100 In>Ij^ckaHK67_E8aMo6d1
+R8
+32
+Z32 !s110 1761921256
+!i10b 1
+R27
+Z33 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_Latch.vhd|
+Z34 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_Latch.vhd|
+!i113 1
+R13
+R14
+Ad_latch_arch
+R3
+R4
+DEx4 work 7 d_latch 0 22 DPgReBPoN5mMe1NZM0flE1
+l23
+L12
+VCL4XGMae;kS5bhW8eiBJ;3
+!s100 CAh^WIl<O0cfURaJQja6i3
+R8
+32
+R32
+!i10b 1
+R27
+R33
+R34
+!i113 1
+R13
+R14
+Edecoder
+R18
+Z35 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+R3
+R4
+R5
+Z36 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/decoder.vhd
+Z37 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/decoder.vhd
+l0
+L5
+VgYgKI;^eFGdHhLUOEb4<z0
+!s100 YVYFLE>Z;@XhmGk6Dh<XN3
+R8
+32
+R9
+!i10b 1
+R10
+Z38 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/decoder.vhd|
+Z39 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/decoder.vhd|
+!i113 1
+R13
+R14
+Abehavioral
+R35
+R3
+R4
+DEx4 work 7 decoder 0 22 gYgKI;^eFGdHhLUOEb4<z0
+l17
+L16
+VAmM2Df];TP:QVR3VFFR703
+!s100 <0o2>LJA2DXXWAz[@W_hI0
+R8
+32
+R9
+!i10b 1
+R10
+R38
+R39
+!i113 1
+R13
+R14
+Efull_adder
+R18
+R3
+R4
+R5
+Z40 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/full_adder.vhd
+Z41 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/full_adder.vhd
+l0
+L4
+V;lY8GoLm2@od_N[9Qng9:2
+!s100 ;c2N8n1`Kd8`<0zDd0_CW2
+R8
+32
+R32
+!i10b 1
+R27
+Z42 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/full_adder.vhd|
+Z43 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/full_adder.vhd|
+!i113 1
+R13
+R14
+Afull_adder_arch
+R3
+R4
+DEx4 work 10 full_adder 0 22 ;lY8GoLm2@od_N[9Qng9:2
+l24
+L12
+VMW>BklC=KATmHc`@odo^W0
+!s100 aZmdNUcBL`>m3=cnDj:AI3
+R8
+32
+R32
+!i10b 1
+R27
+R42
+R43
+!i113 1
+R13
+R14
+Ehalf_adder
+R18
+R3
+R4
+R5
+Z44 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/half_adder.vhd
+Z45 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/half_adder.vhd
+l0
+L4
+V0nUFk[zVY=Ak<dTNESIBd1
+!s100 mAS3THDI:aE<3cN^`@M7T1
+R8
+32
+R32
+!i10b 1
+R27
+Z46 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/half_adder.vhd|
+Z47 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/half_adder.vhd|
+!i113 1
+R13
+R14
+Ahalf_adder_arch
+R3
+R4
+DEx4 work 10 half_adder 0 22 0nUFk[zVY=Ak<dTNESIBd1
+l15
+L13
+VN=dCSn_aO6@g?eNlm^P0C1
+!s100 GO`SMTGcheHn]d01Ob2<f0
+R8
+32
+R32
+!i10b 1
+R27
+R46
+R47
+!i113 1
+R13
+R14
+Emux_2to1
+Z48 w1761889480
+R1
+R2
+R35
+R3
+R4
+R5
+Z49 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux2to1.vhd
+Z50 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux2to1.vhd
+l0
+L8
+Vn^NFY=2i?X5XoM<Zl8P]L1
+!s100 dzIQSS?:@YDX;zPRfW:=i2
+R8
+32
+R9
+!i10b 1
+R10
+Z51 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux2to1.vhd|
+Z52 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux2to1.vhd|
+!i113 1
+R13
+R14
+Amux_2to1_arch
+R1
+R2
+R35
+R3
+R4
+DEx4 work 8 mux_2to1 0 22 n^NFY=2i?X5XoM<Zl8P]L1
+l17
+L16
+V0_TMzP^=T3j:ZFGI62[AE3
+!s100 a[KDm9ZV@0bP0OBFi>l030
+R8
+32
+R9
+!i10b 1
+R10
+R51
+R52
+!i113 1
+R13
+R14
+Emux_32to1
+Z53 w1761889490
+R1
+R2
+R35
+R3
+R4
+R5
+Z54 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux32to1.vhd
+Z55 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux32to1.vhd
+l0
+L8
+VF0]B:;W^4QFF23VVY?S=m3
+!s100 _P65;TFzSK:_obm6SeNUk0
+R8
+32
+R9
+!i10b 1
+R10
+Z56 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux32to1.vhd|
+Z57 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux32to1.vhd|
+!i113 1
+R13
+R14
+Amux_32to1_arch
+R1
+R2
+R35
+R3
+R4
+DEx4 work 9 mux_32to1 0 22 F0]B:;W^4QFF23VVY?S=m3
+l17
+L16
+V90f;a_>zP1O]YMe_UO>e73
+!s100 ^Ui?V4fh;1h4al2OQ]LoG0
+R8
+32
+R9
+!i10b 1
+R10
+R56
+R57
+!i113 1
+R13
+R14
+Pmy_components
+R1
+R3
+R4
+w1761889451
+R5
+8C:/Users/USER_Admin/Desktop/nirath_midterm/my_components.vhd
+FC:/Users/USER_Admin/Desktop/nirath_midterm/my_components.vhd
+l0
+L8
+VfWbmV?[0DAF<zMLS?]JE12
+!s100 C4E0POM;ifohJl??N5k9<3
+R8
+32
+R32
+!i10b 1
+R27
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Desktop/nirath_midterm/my_components.vhd|
+!s107 C:/Users/USER_Admin/Desktop/nirath_midterm/my_components.vhd|
+!i113 1
+R13
+R14
+Pmy_types
+R3
+R4
+R18
+R5
+8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/my_types.vhd
+FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/my_types.vhd
+l0
+L4
+VYYA6aXkZc<G>=3^nzTWiD2
+!s100 61ZgZ9CX2mf7=NndlX]3g2
+R8
+32
+R32
+!i10b 1
+R27
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/my_types.vhd|
+!s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/my_types.vhd|
+!i113 1
+R13
+R14
+En_bit_register
+R18
+R3
+R4
+R5
+Z58 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/n_bit_register.vhd
+Z59 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/n_bit_register.vhd
+l0
+L4
+VbZ3[9Xm5Q1]<l?Vn6^Y461
+!s100 dhcR=Ymh4J?cmK::NYdQ_2
+R8
+32
+R9
+!i10b 1
+R10
+Z60 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/n_bit_register.vhd|
+Z61 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/n_bit_register.vhd|
+!i113 1
+R13
+R14
+An_bit_register_arch
+R3
+R4
+DEx4 work 14 n_bit_register 0 22 bZ3[9Xm5Q1]<l?Vn6^Y461
+l23
+L14
+VaHNji2?0@84e87JV=;5Ba2
+!s100 AY15hITkJMFCS0R=Y;@6[3
+R8
+32
+R9
+!i10b 1
+R10
+R60
+R61
+!i113 1
+R13
+R14
+Enbit_add_sub
+R18
+R3
+R4
+R5
+Z62 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/nbit_add_sub.vhd
+Z63 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/nbit_add_sub.vhd
+l0
+L4
+VYNfLfeCFY=kjTi5ZaSl]Z0
+!s100 NWOP4mTfe^lM4D<jeUETC1
+R8
+32
+R9
+!i10b 1
+R10
+Z64 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/nbit_add_sub.vhd|
+Z65 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/nbit_add_sub.vhd|
+!i113 1
+R13
+R14
+Anbit_add_sub_arch
+R3
+R4
+DEx4 work 12 nbit_add_sub 0 22 YNfLfeCFY=kjTi5ZaSl]Z0
+l31
+L18
+VHPzNeHP2d7Lm3XQkBddX93
+!s100 Wz?5_c;T?_AjFO@Qi8dED3
+R8
+32
+R9
+!i10b 1
+R10
+R64
+R65
+!i113 1
+R13
+R14
+Enirath_control_unit
+Z66 w1761921250
+R3
+R4
+R5
+Z67 8C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_control_unit.vhd
+Z68 FC:/Users/USER_Admin/Desktop/nirath_midterm/nirath_control_unit.vhd
+l0
+L4
+VjKKD<?goLjKgJeiU<6W2o2
+!s100 7cXQ>mO:SA]<RIO8PM::Y1
+R8
+32
+R9
+!i10b 1
+R10
+Z69 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_control_unit.vhd|
+Z70 !s107 C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_control_unit.vhd|
+!i113 1
+R13
+R14
+Abehavioral
+R3
+R4
+DEx4 work 19 nirath_control_unit 0 22 jKKD<?goLjKgJeiU<6W2o2
+l17
+L16
+VdlgG]7Ddo899gfHJ4^K`62
+!s100 <oHVTbnG_b7Zd]4j[k7<:2
+R8
+32
+R9
+!i10b 1
+R10
+R69
+R70
+!i113 1
+R13
+R14
+Enirath_register_file
+Z71 w1761892618
+R1
+R2
+R3
+R4
+R5
+Z72 8C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_register_file.vhd
+Z73 FC:/Users/USER_Admin/Desktop/nirath_midterm/nirath_register_file.vhd
+l0
+L9
+VVVQ?VF?NP6]GTLAJFP2i23
+!s100 _cD<Q=7NEa4A7fHDV`>[i1
+R8
+32
+R9
+!i10b 1
+R10
+Z74 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_register_file.vhd|
+Z75 !s107 C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_register_file.vhd|
+!i113 1
+R13
+R14
+Abehavioral
+R1
+R2
+R3
+R4
+DEx4 work 20 nirath_register_file 0 22 VVQ?VF?NP6]GTLAJFP2i23
+l69
+L24
+VZ7VX1lT5PAMCQEk5Uc@Oj3
+!s100 YKacC96@>=CiHNFkB[dCU2
+R8
+32
+R9
+!i10b 1
+R10
+R74
+R75
+!i113 1
+R13
+R14
+Eprocessor_tb
+Z76 w1761903645
+R1
+R2
+R35
+R3
+R4
+R5
+Z77 8C:/Users/USER_Admin/Desktop/nirath_midterm/processor_tb.vhd
+Z78 FC:/Users/USER_Admin/Desktop/nirath_midterm/processor_tb.vhd
+l0
+L9
+V6FN=Hlz9;o_YQ28fAGWzf3
+!s100 L1Q@=mf24_0Pl9f=AM48[2
+R8
+32
+R9
+!i10b 1
+R10
+Z79 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Desktop/nirath_midterm/processor_tb.vhd|
+Z80 !s107 C:/Users/USER_Admin/Desktop/nirath_midterm/processor_tb.vhd|
+!i113 1
+R13
+R14
+Abehavioral
+R1
+R2
+R35
+R3
+R4
+DEx4 work 12 processor_tb 0 22 6FN=Hlz9;o_YQ28fAGWzf3
+l84
+L12
+V<g2ZF6CSILo<f1C19Egl=1
+!s100 WenhTQ7:3]7UZ2GDi48:02
+R8
+32
+R9
+!i10b 1
+R10
+R79
+R80
+!i113 1
+R13
+R14
+Eregister_file
+Z81 w1761889507
+R1
+R2
+R3
+R4
+R5
+Z82 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/register_file.vhd
+Z83 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/register_file.vhd
+l0
+L10
+VIcCOR7`;3H<kjGi;?<2Ed1
+!s100 Oim:cJTWa4K@KMP44?PBX2
+R8
+32
+Z84 !s110 1761889524
+!i10b 1
+Z85 !s108 1761889524.000000
+Z86 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/register_file.vhd|
+Z87 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/register_file.vhd|
+!i113 1
+R13
+R14
+Aregister_file_arch
+R1
+R2
+R3
+R4
+DEx4 work 13 register_file 0 22 IcCOR7`;3H<kjGi;?<2Ed1
+l58
+L24
+VgP3@GgfNAbnnjJCShVbmi3
+!s100 2<b4z18zz3`VT95GML7dM3
+R8
+32
+R84
+!i10b 1
+R85
+R86
+R87
+!i113 1
+R13
+R14
+Eregisters_add_sub_tb
+Z88 w1761889519
+R1
+R2
+R35
+Z89 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+R3
+R4
+R5
+Z90 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/registers_add_sub_tb.vhd
+Z91 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/registers_add_sub_tb.vhd
+l0
+L9
+VN?g198fmi>5Pe9;`zXdDP1
+!s100 n9R1X4`ccede@SXiMEm;Y2
+R8
+32
+R21
+!i10b 1
+R22
+Z92 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/registers_add_sub_tb.vhd|
+Z93 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/registers_add_sub_tb.vhd|
+!i113 1
+R13
+R14
+Aregisters_add_sub_tb_arch
+R1
+R2
+R35
+R89
+R3
+R4
+DEx4 work 20 registers_add_sub_tb 0 22 N?g198fmi>5Pe9;`zXdDP1
+l72
+L12
+VOH=5M_?k_Z8L>>eM]Zel[0
+!s100 Tg0_WX0C]keYKzHJ:fgAW2
+R8
+32
+R21
+!i10b 1
+R22
+R92
+R93
+!i113 1
+R13
+R14
+Esr_latch
+R18
+R3
+R4
+R5
+Z94 8C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/SR_Latch.vhd
+Z95 FC:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/SR_Latch.vhd
+l0
+L5
+VHzB`B2YzDdV0@A>oUOTC32
+!s100 ccBDoY?31ofAfD4<XW?OT0
+R8
+32
+R32
+!i10b 1
+R27
+Z96 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/SR_Latch.vhd|
+Z97 !s107 C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/SR_Latch.vhd|
+!i113 1
+R13
+R14
+Asr_latch_arch
+R3
+R4
+DEx4 work 8 sr_latch 0 22 HzB`B2YzDdV0@A>oUOTC32
+l17
+L12
+VY88PgUmYED8z]AX[46h9N0
+!s100 ]Sb95fLLif<GXTUEgk]b@3
+R8
+32
+R32
+!i10b 1
+R27
+R96
+R97
+!i113 1
+R13
+R14

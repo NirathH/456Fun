@@ -1,0 +1,144 @@
+C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux32to1.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux32to1.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package my_types
+-- Loading package my_components
+-- Compiling entity mux_32to1
+-- Compiling architecture mux_32to1_arch of mux_32to1
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/decoder.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/decoder.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity decoder
+-- Compiling architecture Behavioral of decoder
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux2to1.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/mux2to1.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package my_types
+-- Loading package my_components
+-- Compiling entity mux_2to1
+-- Compiling architecture mux_2to1_arch of mux_2to1
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/n_bit_register.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/n_bit_register.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity n_bit_register
+-- Compiling architecture n_bit_register_arch of n_bit_register
+
+} {} {}} C:/Users/USER_Admin/Desktop/nirath_midterm/processor_tb.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Desktop/nirath_midterm/processor_tb.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package my_types
+-- Loading package my_components
+-- Compiling entity processor_tb
+-- Compiling architecture Behavioral of processor_tb
+
+} {} {}} C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_control_unit.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_control_unit.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity nirath_control_unit
+-- Compiling architecture Behavioral of nirath_control_unit
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/half_adder.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/half_adder.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity half_adder
+-- Compiling architecture half_adder_arch of half_adder
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/my_types.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/my_types.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling package my_types
+
+} {} {}} C:/Users/USER_Admin/Desktop/nirath_midterm/add_sub_processor.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Desktop/nirath_midterm/add_sub_processor.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package my_types
+-- Loading package my_components
+-- Compiling entity add_sub_processor
+-- Compiling architecture Behavioral of add_sub_processor
+
+} {} {}} C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_register_file.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Desktop/nirath_midterm/nirath_register_file.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package my_types
+-- Loading package my_components
+-- Compiling entity nirath_register_file
+-- Compiling architecture Behavioral of nirath_register_file
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/nbit_add_sub.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/nbit_add_sub.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity nbit_add_sub
+-- Compiling architecture nbit_add_sub_arch of nbit_add_sub
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_Latch.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_Latch.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity D_Latch
+-- Compiling architecture D_Latch_arch of D_Latch
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_FlipFlop.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/D_FlipFlop.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity D_FlipFlop
+-- Compiling architecture D_FlipFlop_arch of D_FlipFlop
+
+} {} {}} C:/Users/USER_Admin/Desktop/nirath_midterm/my_components.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Desktop/nirath_midterm/my_components.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package my_types
+-- Compiling package my_components
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/SR_Latch.vhd {2 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/SR_Latch.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity SR_Latch
+-- Compiling architecture SR_Latch_arch of SR_Latch
+** Warning: C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/SR_Latch.vhd(21): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+** Warning: C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/SR_Latch.vhd(22): (vcom-1207) An abstract literal and an identifier must have a separator between them.
+
+} {} {}} C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/full_adder.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/USER_Admin/Downloads/lab6_midterm_example/lab6_midterm_example/full_adder.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity full_adder
+-- Compiling architecture full_adder_arch of full_adder
+
+} {} {}}
